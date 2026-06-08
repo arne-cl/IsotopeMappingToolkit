@@ -171,7 +171,7 @@ def parse_and_print_reaction(reaction_id):
 with open(reaction_xml, 'r') as f:
    reaction_data = f.read()
 
-invalid_reaction_count = 0;
+invalid_reaction_count = 0
 reaction_count = 0
 
 

@@ -94,7 +94,7 @@ for xml_species in reaction_parser.find_all('species'):
    for annotation in xml_species.find_all('rdf:li'):
        resource = annotation.get('rdf:resource')
        resource_split = resource.split("/")[3:]
-       if len(resource_split) > 1:
+       if len(resource_split) == 2:
           db, ident = resource_split
           
           if db == "metanetx.chemical":
@@ -143,7 +143,7 @@ for xml_species in reaction_parser.find_all('species'):
 
 for xml_react in reaction_parser.find_all('reaction'):
 
-     if xml_react.find('listOfProducts') == None:
+     if xml_react.find('listOfProducts') is None:
         continue # skip sinks
 
      bigg_id = xml_react.get('id')
@@ -257,7 +257,7 @@ def parse_and_print_xml_reaction(educts, products):
 with open(outputsmiles, 'w') as omf:
  for xml_react in reaction_parser.find_all('reaction'):
 
-   if xml_react.find('listOfProducts') == None:
+   if xml_react.find('listOfProducts') is None:
       continue # skip sinks
       
    reversible = xml_react.get('reversible').lower() == "true"

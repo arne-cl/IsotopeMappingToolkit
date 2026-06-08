@@ -245,7 +245,7 @@ with open( mappedsmiles , 'r') as smiles_file:
     name_line = smiles_file.readline()
     mapped_smiles_line = smiles_file.readline()
     if not name_line or not  mapped_smiles_line:
-       break;
+       break
 
     smiles_str = mapped_smiles_line.strip().replace("@", '').replace("/", '')
     names_str = name_line.strip()

@@ -2,7 +2,6 @@
 
 import sys
 import csv
-from bs4 import BeautifulSoup
 import os
 
 db_file_path = os.path.realpath(os.path.dirname(__file__))+'/metanetx'
@@ -157,7 +156,7 @@ def parse_and_print_reaction(reaction_id):
    return (True, name_formula, smiles_formula)
 
 
-invalid_reaction_count = 0;
+invalid_reaction_count = 0
 reaction_count = 0
 
 with open(outputsmiles, 'w') as omf:

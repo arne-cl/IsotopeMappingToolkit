@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
 
-import os
 import sys
 import enum
 
@@ -191,7 +190,7 @@ with open( mappedsmiles , 'r') as smiles_file:
     name_line = smiles_file.readline()
     mapped_smiles_line = smiles_file.readline()
     if not name_line or not  mapped_smiles_line:
-       break;
+       break
 
     logging.info("Next Reaction ==============")
     logging.info(name_line.strip())
